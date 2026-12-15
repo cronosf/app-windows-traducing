@@ -1,0 +1,25 @@
+TRADUCING — Copyright (c) 2026 CRONOSF DEV. Todos los derechos reservados.
+Desarrollado por CRONOSF DEV.
+
+AVISO IMPORTANTE ANTES DE DISTRIBUIR
+Los componentes de terceros conservan sus propias licencias.
+El motor de voz Piper (https://github.com/rhasspy/piper, con espeak-ng, GPL-3.0)
+NO forma parte de TRADUCING ni se distribuye con él: es un programa aparte que
+cada usuario descarga desde su proyecto original.
+Qt (PySide6, LGPL-3.0) y libsoxr (soxr, LGPL-2.1) van como bibliotecas
+separadas que el usuario puede sustituir en la carpeta del programa.
+
+Componentes principales:
+  PySide6 (Qt)            LGPL-3.0
+  faster-whisper          MIT          CTranslate2       MIT
+  Modelos Whisper         MIT          Silero VAD        MIT
+  onnxruntime             MIT          SentencePiece     Apache-2.0
+  SoundCard               BSD-3        soxr              LGPL-2.1
+  comtypes, pycaw         MIT          requests          Apache-2.0
+  psutil                  BSD-3        NumPy             BSD-3
+  cryptography (firmas)   Apache-2.0 / BSD-3
+  Inter, Space Grotesk    SIL OFL 1.1 (ver assets/fonts)
+  Modelos OPUS-MT (vía Argos)          CC-BY / MIT según el paquete
+  lxml                    BSD-3        pypdfium2 / PDFium  Apache-2.0 / BSD-3
+  RapidFuzz               MIT          PyWinRT (OCR)       MIT
+  Voces Piper                          licencia propia de cada voz (ver su MODEL_CARD)
